@@ -1,5 +1,5 @@
-[before.webm](https://github.com/32bitkid/sci.js/assets/73438/f62b603d-8c7f-4f9b-8ba4-fda82c3e88f4)
-[after.webm](https://github.com/32bitkid/sci.js/assets/73438/b5c13a47-6470-4322-a020-fa4c5a78af96)
+![before](https://github.com/32bitkid/sci.js/assets/73438/a58e922d-4ca0-4bd0-8c68-7ac128f3ba36)
+![after](https://github.com/32bitkid/sci.js/assets/73438/93639527-c89b-4e57-acef-43f0bf895ed3)
 
 ## Example
 
